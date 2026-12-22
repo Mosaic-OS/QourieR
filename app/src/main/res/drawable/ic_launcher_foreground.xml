@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Four symbols on one grid of 16x16 QR modules, 2.75 units each: every symbol is 7x7 modules and
+     the gap is 2, which keeps the corners inside the 33 unit safe-zone radius. The finder patterns
+     have real holes, so this is also the monochrome layer of the adaptive icon. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- arrow up -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.625,32L51.25,41.625H44.375V51.25H38.875V41.625H32z" />
+    <!-- finder pattern top-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M56.75,32h19.25v19.25h-19.25zM59.5,34.75h13.75v13.75h-13.75zM63.625,38.875h5.5v5.5h-5.5z" />
+    <!-- finder pattern bottom-left -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M32,56.75h19.25v19.25h-19.25zM34.75,59.5h13.75v13.75h-13.75zM38.875,63.625h5.5v5.5h-5.5z" />
+    <!-- arrow down -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M66.375,76L56.75,66.375H63.625V56.75H69.125V66.375H76z" />
+</vector>

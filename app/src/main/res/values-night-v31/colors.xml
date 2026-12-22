@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown until the first frame is drawn; the closest the system has to the theme's
+         surface colour on these versions (ui/Theme.kt), which is computed, not a resource. -->
+    <color name="window_background">@android:color/system_neutral2_900</color>
+</resources>

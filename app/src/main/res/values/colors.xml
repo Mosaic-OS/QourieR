@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shown until the first frame is drawn; matches the theme's surface colour (ui/Theme.kt). -->
+    <color name="window_background">#F9F9FF</color>
+    <!-- Launcher icon: tones 30 and 40 of the primary colour. -->
+    <color name="launcher_background">#284777</color>
+    <color name="launcher_background_clover">#415F91</color>
+</resources>

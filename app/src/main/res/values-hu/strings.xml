@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Shared -->
+    <string name="back">Vissza</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.1f KB</string>
+    <string name="size_megabytes">%1$.2f MB</string>
+    <string name="size_unknown">Ismeretlen méret</string>
+    <string name="rate_per_second">%1$s/s</string>
+    <string name="duration_seconds">%1$d mp</string>
+    <string name="duration_minutes_seconds">%1$d p %2$d mp</string>
+
+    <!-- Home -->
+    <string name="home_tagline">Vigyen át egy fájlt két telefon között, mindössze a képernyővel és a kamerával.</string>
+    <string name="home_send_subtitle">Válasszon egy fájlt, és ez a képernyő QR-kódok sorozataként sugározza.</string>
+    <string name="home_receive_subtitle">Irányítsa a kamerát a másik telefonra, és az app összerakja a fájlt.</string>
+    <string name="home_note">Mindkét telefononra telepíteni kell az alkalmazást. Nem kell hálózat, párosítás vagy fiók.</string>
+
+    <!-- Speed presets -->
+    <string name="preset_safe">Biztos</string>
+    <string name="preset_safe_description">Egy nagy kód, másodpercenként legfeljebb 15 váltással. Régebbi telefonokhoz, gyenge fényhez vagy bizonytalan kézhez.</string>
+    <string name="preset_balanced">Kiegyensúlyozott</string>
+    <string name="preset_balanced_description">Két kód, mindkettő másodpercenként legfeljebb 30 váltással. A legtöbb telefonhoz jó választás.</string>
+    <string name="preset_turbo">Turbó</string>
+    <string name="preset_turbo_description">Két maximális sűrűségű kód, 120 Hz-es képernyőn mindkettő másodpercenként legfeljebb 60 váltással. Támassza meg mindkét telefont, 10-15 cm-re egymástól. A fogadónak éles képű kamera kell.</string>
+
+    <!-- Send: choosing -->
+    <string name="send_title">Fájl küldése</string>
+    <string name="send_step_file">1. Válassza ki a fájlt</string>
+    <string name="send_nothing_selected">Még nincs kiválasztott fájl.</string>
+    <string name="send_browse">Fájlok tallózása</string>
+    <string name="send_choose_different">Másik fájl választása</string>
+    <string name="send_step_speed">2. Válassz sebességet</string>
+    <string name="send_tip">Tipp: fektesd le mindkét telefont, és tartsd őket 10-20 cm-re egymástól. A fogadónak nem kell minden kód, így egy kis megingás csak egy pillanatba kerül.</string>
+    <string name="send_preparing">Előkészítés…</string>
+    <string name="send_start">Sugárzás indítása</string>
+    <string name="send_default_file_name">fajl.bin</string>
+
+    <!-- Send: preset summary -->
+    <string name="summary_qr_code">QR-kód</string>
+    <string name="summary_qr_code_value">V%1$d-%2$s · egyenként %3$d B</string>
+    <string name="codes_on_screen">Kódok a képernyőn</string>
+    <string name="summary_code_rate">Kódváltás</string>
+    <string name="summary_code_rate_value">egyenként %1$.0f / s (%2$.0f Hz-es képernyő)</string>
+    <string name="summary_peak">Csúcssebesség</string>
+    <string name="summary_best_time">Legjobb esetben</string>
+
+    <!-- Send: broadcasting -->
+    <string name="broadcast_size">Méret</string>
+    <string name="broadcast_size_packed">%1$s → %2$s tömörítve</string>
+    <string name="broadcast_qr">QR</string>
+    <plurals name="broadcast_qr_value">
+        <item quantity="one">V%1$d-%2$s × %3$d · %4$d blokk</item>
+        <item quantity="other">V%1$d-%2$s × %3$d · %4$d blokk</item>
+    </plurals>
+    <string name="broadcast_display">Kijelző</string>
+    <plurals name="broadcast_display_value">
+        <item quantity="one">%1$.0f Hz · kódonként %2$d képfrissítés</item>
+        <item quantity="other">%1$.0f Hz · kódonként %2$d képfrissítés</item>
+    </plurals>
+    <string name="broadcast_codes_value">%1$.0f / s (eddig %2$d)</string>
+    <string name="broadcast_raw_rate">Nyers sebesség</string>
+    <string name="broadcast_buffer">Kódolópuffer</string>
+    <string name="broadcast_buffer_value">%1$d kód előre</string>
+    <string name="broadcast_full_pass">Egy teljes kör</string>
+    <string name="broadcast_show_details">Több részlet</string>
+    <string name="broadcast_hide_details">Kevesebb részlet</string>
+    <string name="broadcast_stop">Leállítás</string>
+    <string name="broadcast_no_room">A kódok itt nem férnek el. Növeld meg az ablakot, vagy rejtsd el a részleteket, ha látszanak.</string>
+
+    <!-- Send: errors -->
+    <string name="error_file_too_large">A fájl nagyobb, mint %1$d MB.</string>
+    <string name="error_open_file">Nem sikerült megnyitni a kiválasztott fájlt.</string>
+    <string name="error_file_empty">A fájl üres.</string>
+    <string name="error_too_large_for_preset">Ez a fájl túl nagy a(z) %1$s beállításhoz. Válassz gyorsabbat.</string>
+    <string name="error_prepare">Nem sikerült előkészíteni a fájlt.</string>
+
+    <!-- Receive: permission -->
+    <string name="receive_title">Fájl fogadása</string>
+    <string name="receive_permission_needed">A QourieR alkalmazásnak szüksége van a kamerára a kódok beolvasásához.</string>
+    <string name="receive_permission_denied">A QourieR alkalmazásnak szüksége van a kamerára a kódok beolvasásához. Add meg az engedélyt a Beállításokban, majd térj vissza.</string>
+    <string name="receive_permission_waiting">Várakozás a kameraengedélyre…</string>
+    <string name="receive_permission_ask_again">Kérés újra</string>
+    <string name="receive_permission_settings">Beállítások megnyitása</string>
+
+    <!-- Receive: scanning -->
+    <string name="receive_detail">Részletes: %1$d</string>
+    <string name="receive_standard">Normál: %1$d</string>
+    <string name="receive_restart">Újrakezdés</string>
+    <string name="receive_preview">Kameraelőnézet</string>
+    <string name="receive_preview_focus">fókuszálás középre és rögzítés</string>
+    <string name="receive_focusing">Fókuszálás…</string>
+    <string name="receive_focus_locked">Fókusz rögzítve. Az újrafókuszáláshoz koppints ismét az előnézetre.</string>
+    <string name="receive_focus_failed">Oda nem sikerült fókuszálni. Koppints újra a kódokra, vagy tedd kicsit távolabb egymástól a telefonokat.</string>
+    <string name="receive_focus_unsupported">Ez a kamera nem tud kérésre fókuszálni. Mozgasd a telefonokat, amíg a kódok élesnek nem látszanak.</string>
+    <string name="receive_focus_hint">Koppints a kódokra az előnézetben a fókusz beállításához és rögzítéséhez. Támaszd meg mindkét telefont, hogy semmi se mozduljon. Válts Részletes módra, ha a kódok aprónak látszanak.</string>
+    <string name="receive_point_camera">Irányítsd a kamerát a küldő telefonra.</string>
+    <string name="receive_point_camera_hint">A kódok töltsék ki a képet, és tartsd mozdulatlanul a telefont. Nem baj, ha néhány kód kimarad - az adatfolyam pótolja.</string>
+    <string name="receive_receiving">Fogadás…</string>
+    <string name="receive_symbols">Begyűjtött szimbólumok</string>
+    <string name="receive_solving">összeállítás…</string>
+    <string name="receive_starting_over">A fájl fogadása elölről kezdődött.</string>
+    <string name="receive_saving">Mentés…</string>
+    <string name="receive_file_size">Fájlméret</string>
+    <string name="receive_file_size_packed">%1$s (tömörítve)</string>
+    <string name="receive_incoming">Bejövő sebesség</string>
+    <string name="receive_repeated">Ismétlődő kódok</string>
+    <string name="receive_camera">Kamera</string>
+    <string name="receive_camera_starting">indítás…</string>
+    <string name="receive_camera_value">%1$d × %2$d, %3$.0f kép/s</string>
+    <string name="receive_decoding">Dekódolás</string>
+    <plurals name="receive_decoding_value">
+        <item quantity="one">%1$.0f / s · %2$.0f ms · %3$d szál</item>
+        <item quantity="other">%1$.0f / s · %2$.0f ms · %3$d szál</item>
+    </plurals>
+    <string name="receive_codes_per_frame">Kód képkockánként</string>
+    <string name="receive_skipped">Kihagyva (foglalt)</string>
+
+    <!-- Receive: done -->
+    <string name="received_title">Fájl megérkezett</string>
+    <string name="received_verified">Ellenőrzőösszeg rendben.</string>
+    <string name="received_verified_details">Ellenőrzőösszeg rendben. %1$s, %2$.1f mp alatt (%3$s).</string>
+    <string name="received_open">Megnyitás</string>
+    <string name="received_share">Megosztás</string>
+    <string name="received_another">Újabb fogadása</string>
+    <string name="received_done">Kész</string>
+    <string name="received_path_downloads">Letöltések/QourieR/%1$s</string>
+    <string name="received_default_file_name">fogadott.bin</string>
+    <string name="received_open_failed">Ezen a telefonon egyik app sem tudja megnyitni a fájlt. Megosztani azért lehet.</string>
+    <string name="received_share_failed">Nem sikerült megosztani a fájlt.</string>
+
+    <!-- Receive: errors -->
+    <string name="try_again">Próbálja újra</string>
+    <string name="error_decoder">A QR-dekódolót nem sikerült betölteni ezen az eszközön.</string>
+    <string name="error_camera">Nem sikerült megnyitni a kamerát.</string>
+    <string name="error_solve">Nem sikerült összerakni a fájlt a beérkezett kódokból.</string>
+    <string name="error_malformed_header">Hibás fejléc érkezett.</string>
+    <string name="error_checksum">Az összerakott fájl ellenőrzőösszege nem egyezik. Igazítsa meg a telefonokat, és próbálja újra.</string>
+    <string name="error_decompress">Nem sikerült kicsomagolni a fogadott adatokat.</string>
+    <string name="error_save">Nem sikerült menteni.</string>
+    <string name="error_save_create">Nem sikerült fájlt létrehozni a Letöltések mappában.</string>
+    <string name="error_save_open">Nem sikerült megnyitni a célfájlt.</string>
+</resources>

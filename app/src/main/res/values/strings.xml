@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">QourieR</string>
+
+    <!-- Shared -->
+    <string name="back">Back</string>
+    <string name="unknown_value" translatable="false">-</string>
+    <string name="size_bytes">%1$d B</string>
+    <string name="size_kilobytes">%1$.1f KB</string>
+    <string name="size_megabytes">%1$.2f MB</string>
+    <string name="size_unknown">Unknown size</string>
+    <string name="rate_per_second">%1$s/s</string>
+    <string name="duration_seconds">%1$ds</string>
+    <string name="duration_minutes_seconds">%1$dm %2$ds</string>
+
+    <!-- Home -->
+    <string name="home_tagline">Move a file between two phones with nothing but a screen and a camera.</string>
+    <string name="home_send_subtitle">Pick a file and turn this screen into a stream of QR codes.</string>
+    <string name="home_receive_subtitle">Point the camera at the other phone and rebuild the file.</string>
+    <string name="home_note">Both phones need this app. No network, no pairing, no accounts.</string>
+
+    <!-- Speed presets -->
+    <string name="preset_safe">Safe</string>
+    <string name="preset_safe_description">One large code, replaced up to 15 times a second. For older phones, poor light, or an unsteady hand.</string>
+    <string name="preset_balanced">Balanced</string>
+    <string name="preset_balanced_description">Two codes, each replaced up to 30 times a second. A good default for most phones.</string>
+    <string name="preset_turbo">Turbo</string>
+    <string name="preset_turbo_description">Two maximum-density codes, each replaced up to 60 times a second on a 120 Hz screen. Prop both phones up, 10-15 cm apart. The receiver needs a sharp camera.</string>
+
+    <!-- Send: choosing -->
+    <string name="send_title">Serve a file</string>
+    <string name="send_step_file">1. Choose the file</string>
+    <string name="send_nothing_selected">Nothing selected yet.</string>
+    <string name="send_browse">Browse files</string>
+    <string name="send_choose_different">Choose a different file</string>
+    <string name="send_step_speed">2. Pick a speed</string>
+    <string name="send_tip">Tip: lay both phones flat and keep them 10-20 cm apart. The receiver does not need every code, so a brief wobble only costs a moment.</string>
+    <string name="send_preparing">Preparing…</string>
+    <string name="send_start">Start broadcasting</string>
+    <string name="send_default_file_name">file.bin</string>
+
+    <!-- Send: preset summary -->
+    <string name="summary_qr_code">QR code</string>
+    <!-- QR version, error correction level (a letter), bytes per code -->
+    <string name="summary_qr_code_value">V%1$d-%2$s · %3$d B each</string>
+    <string name="codes_on_screen">Codes on screen</string>
+    <string name="summary_code_rate">Code rate</string>
+    <string name="summary_code_rate_value">%1$.0f / s each (%2$.0f Hz screen)</string>
+    <string name="summary_peak">Peak throughput</string>
+    <string name="summary_best_time">Best case time</string>
+
+    <!-- Send: broadcasting -->
+    <string name="broadcast_size">Size</string>
+    <string name="broadcast_size_packed">%1$s → %2$s packed</string>
+    <string name="broadcast_qr">QR</string>
+    <!-- QR version, error correction level (a letter), codes on screen, blocks in the file -->
+    <plurals name="broadcast_qr_value">
+        <item quantity="one">V%1$d-%2$s × %3$d · %4$d block</item>
+        <item quantity="other">V%1$d-%2$s × %3$d · %4$d blocks</item>
+    </plurals>
+    <string name="broadcast_display">Display</string>
+    <plurals name="broadcast_display_value">
+        <item quantity="one">%1$.0f Hz · each code held %2$d refresh</item>
+        <item quantity="other">%1$.0f Hz · each code held %2$d refreshes</item>
+    </plurals>
+    <string name="broadcast_codes_value">%1$.0f / s (%2$d so far)</string>
+    <string name="broadcast_raw_rate">Raw rate</string>
+    <string name="broadcast_buffer">Encoder buffer</string>
+    <string name="broadcast_buffer_value">%1$d ahead</string>
+    <string name="broadcast_full_pass">One full pass</string>
+    <string name="broadcast_show_details">Show details</string>
+    <string name="broadcast_hide_details">Hide details</string>
+    <string name="broadcast_stop">Stop</string>
+    <string name="broadcast_no_room">The codes do not fit here. Make the window larger or hide the details if they are open.</string>
+
+    <!-- Send: errors -->
+    <string name="error_file_too_large">The file is larger than %1$d MB.</string>
+    <string name="error_open_file">Could not open the selected file.</string>
+    <string name="error_file_empty">The file is empty.</string>
+    <string name="error_too_large_for_preset">This file is too large for the %1$s preset. Pick a faster preset.</string>
+    <string name="error_prepare">Could not prepare that file.</string>
+
+    <!-- Receive: permission -->
+    <string name="receive_title">Receive a file</string>
+    <string name="receive_permission_needed">QourieR needs the camera to read the codes.</string>
+    <string name="receive_permission_denied">QourieR needs the camera to read the codes. Grant the permission in Settings, then come back.</string>
+    <string name="receive_permission_waiting">Waiting for camera permission…</string>
+    <string name="receive_permission_ask_again">Ask again</string>
+    <string name="receive_permission_settings">Open settings</string>
+
+    <!-- Receive: scanning -->
+    <string name="receive_detail">Detail: %1$d</string>
+    <string name="receive_standard">Standard: %1$d</string>
+    <string name="receive_restart">Restart</string>
+    <string name="receive_preview">Camera preview</string>
+    <string name="receive_preview_focus">focus on the middle and lock</string>
+    <string name="receive_focusing">Focusing…</string>
+    <string name="receive_focus_locked">Focus locked. Tap the preview again to refocus.</string>
+    <string name="receive_focus_failed">Could not focus there. Tap the codes again, or move the phones a little further apart.</string>
+    <string name="receive_focus_unsupported">This camera cannot focus on request. Move the phones until the codes look sharp.</string>
+    <string name="receive_focus_hint">Tap the codes in the preview to focus and lock. Prop both phones up so nothing moves. Switch to Detail if the codes look tiny in the preview.</string>
+    <string name="receive_point_camera">Point the camera at the sending phone.</string>
+    <string name="receive_point_camera_hint">Fill the frame with the codes and hold steady. Dropped codes are fine — the stream is self-healing.</string>
+    <string name="receive_receiving">Receiving…</string>
+    <string name="receive_symbols">Symbols collected</string>
+    <string name="receive_symbols_value" translatable="false">%1$d / %2$d</string>
+    <string name="receive_solving">solving…</string>
+    <string name="receive_starting_over">Receiving the file again from the start.</string>
+    <string name="receive_saving">Saving…</string>
+    <string name="receive_file_size">File size</string>
+    <string name="receive_file_size_packed">%1$s (packed)</string>
+    <string name="receive_incoming">Incoming</string>
+    <string name="receive_repeated">Repeated codes</string>
+    <string name="receive_camera">Camera</string>
+    <string name="receive_camera_starting">starting…</string>
+    <string name="receive_camera_value">%1$d × %2$d @ %3$.0f fps</string>
+    <string name="receive_decoding">Decoding</string>
+    <plurals name="receive_decoding_value">
+        <item quantity="one">%1$.0f / s · %2$.0f ms · %3$d thread</item>
+        <item quantity="other">%1$.0f / s · %2$.0f ms · %3$d threads</item>
+    </plurals>
+    <string name="receive_codes_per_frame">Codes per frame</string>
+    <string name="receive_codes_per_frame_value" translatable="false">%1$.1f</string>
+    <string name="receive_skipped">Skipped (busy)</string>
+    <string name="receive_skipped_value" translatable="false">%1$.0f%%</string>
+
+    <!-- Receive: done -->
+    <string name="received_title">File received</string>
+    <string name="received_verified">Checksum verified.</string>
+    <!-- File size, seconds, rate -->
+    <string name="received_verified_details">Checksum verified. %1$s in %2$.1f s (%3$s).</string>
+    <string name="received_open">Open</string>
+    <string name="received_share">Share</string>
+    <string name="received_another">Receive another</string>
+    <string name="received_done">Done</string>
+    <string name="received_path_downloads">Downloads/QourieR/%1$s</string>
+    <string name="received_default_file_name">received.bin</string>
+    <string name="received_open_failed">No app on this phone can open the file. You can still share it.</string>
+    <string name="received_share_failed">Could not share the file.</string>
+
+    <!-- Receive: errors -->
+    <string name="try_again">Try again</string>
+    <string name="error_decoder">The QR decoder could not be loaded on this device.</string>
+    <string name="error_camera">Could not open the camera.</string>
+    <string name="error_solve">Could not put the file together from the received codes.</string>
+    <string name="error_malformed_header">Received a malformed header.</string>
+    <string name="error_checksum">Checksum mismatch after reassembly. Reposition the phones and retry.</string>
+    <string name="error_decompress">Could not decompress the received data.</string>
+    <string name="error_save">Could not save.</string>
+    <string name="error_save_create">Could not create a file in Downloads.</string>
+    <string name="error_save_open">Could not open the destination file.</string>
+</resources>

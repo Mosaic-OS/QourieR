@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Two tones of the primary colour; the lighter one is a four-leaf clover with a leaf behind each
+     symbol of the foreground. The colours follow the system palette on Android 12 and later. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="@color/launcher_background"
+        android:pathData="M0,0h108v108h-108z" />
+    <path
+        android:fillColor="@color/launcher_background_clover"
+        android:pathData="M54,29.36A17.5,17.5 0 1 1 78.64,54A17.5,17.5 0 1 1 54,78.64A17.5,17.5 0 1 1 29.36,54A17.5,17.5 0 1 1 54,29.36z" />
+</vector>
