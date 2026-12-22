@@ -19,7 +19,7 @@
 | Turbó | V40-L | 2939 | 2 | ≤ 60/mp (egyenként) | ~172 KB/mp | ~344 KB/mp |
 
 A maximális sebességek elméleti maximumok, a valódi sebesség a környezettől, az eszközök kamerájától és képernyőjétől is függ.
-
+A fájlméret maximum 32MB lehet.
 
 ## Képernyőképek
 

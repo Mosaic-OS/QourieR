@@ -19,7 +19,7 @@
 | Turbo | V40-L | 2939 | 2 | ≤ 60/s each | ~172 KB/s | ~344 KB/s |
 
 Maximum speeds are theoretical maximums. Actual speed also depends on the environment, as well as the cameras and screens of the devices.
-
+File size must be <=32MB.
 
 ## Screenshots
 
